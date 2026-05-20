@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.recommendation.ALSModel","timestamp":1778622718876,"sparkVersion":"4.1.1","uid":"ALS_218a619eeece","paramMap":{"blockSize":4096,"coldStartStrategy":"drop","itemCol":"song_index","userCol":"user_index"},"defaultParamMap":{"blockSize":4096,"coldStartStrategy":"nan","itemCol":"item","predictionCol":"prediction","userCol":"user"},"rank":12}
